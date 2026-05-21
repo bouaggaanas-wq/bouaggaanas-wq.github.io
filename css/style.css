@@ -1,0 +1,36 @@
+body {
+
+    background-color: #f7fdcc;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(255, 255, 92, 0.5), rgba(235, 227, 227, 0.5)), 
+                url('../img/hotel-ras-el-ain.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+
+.card:hover {
+    transform: translateY(-17px);
+    transition: 0.3s;
+}
+
+.navbar-brand {
+    color: #a0ff07;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #77ff07;
+}
+#bt45{
+    background-color :#77ff07;
+    color: white;
+    border:none;
+}
+#anas{
+    color:darkgrey;
+}
+#anas1{
+    color: darkgray;
+}

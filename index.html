@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrimoine du Djerid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Le Djerid</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="oasis.html">Oasis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="architecture.html">Architecture</a></li>
+                    <li class="nav-item"><a class="nav-link" href="traditions.html">Traditions</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-white text-center d-flex align-items-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Bienvenue au Pays des Palmes</h1>
+            <p class="lead">Découvrez la richesse culturelle et naturelle du Djerid tunisien.</p>
+            
+            <button id="btn-explorer" class="btn btn-warning btn-lg px-4" style="background-color: rgb(106, 255, 0); color: white; border: none;" id="bt45">Explorer</button>
+            
+            <div id="message-display" class="mt-4 fw-bold fs-4 text-warning"></div>
+        </div>
+    </header>
+
+    <section id="discover" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Un Patrimoine Unique</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="../img/oasis2.jpg" class="card-img-top" alt="Oasis">
+                        <div class="card-body">
+                            <h5>Oasis de Tozeur</h5>
+                            <p>Un écosystème unique au cœur du désert.</p>
+                            <a href="oasis.html" class="btn btn-outline-dark btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="../img/brique.jpg" class="card-img-top" alt="Architecture">
+                        <div class="card-body">
+                            <h5>L'Art de la Brique</h5>
+                            <p>Une architecture géométrique fascinante.</p>
+                            <a href="architecture.html" class="btn btn-outline-dark btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="../img/soufi2.jpg" class="card-img-top" alt="Traditions">
+                        <div class="card-body">
+                            <h5>Traditions Locales</h5>
+                            <p>Un héritage vivant transmis entre générations.</p>
+                            <a href="traditions.html" class="btn btn-outline-dark btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>&copy; 2026 Patrimoine du Djerid - Mini Projet Étudiant</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
